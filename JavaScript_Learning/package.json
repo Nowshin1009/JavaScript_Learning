@@ -1,0 +1,23 @@
+{
+  "name": "js-for-playwright",
+  "version": "1.0.0",
+  "description": "JavaScript basics needed for Playwright automation",
+  "type": "module",
+  "scripts": {
+    "s01": "node 01-hello.js",
+    "s02": "node 02-variables-datatypes.js",
+    "s03": "node 03-operators-conditions.js",
+    "s04": "node 04-loops.js",
+    "s05": "node 05-functions.js",
+    "s06": "node 06-arrays.js",
+    "s07": "node 07-objects.js",
+    "s08": "node 08-strings.js",
+    "s09": "node 09-modules.js",
+    "s10": "node 10-classes.js",
+    "s11": "node 11-async-await.js",
+    "s12": "node 12-error-handling.js",
+    "s13": "node 13-npm-package-json.js"
+  },
+  "author": "Nowshin",
+  "license": "ISC"
+}
